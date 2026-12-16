@@ -1,5 +1,5 @@
-{% set version = "0.12.0" %}
-{% set sha256 = "0e57c8bdb83e837113f748953e6a7a01c4113d385623e92d23fa1e8186c026b1" %}
+{% set version = "0.12.1" %}
+{% set sha256 = "9cc7ba4c01e72fec83bba5054ca8e05f16334767605775b8df511f59278bf53f" %}
 package:
   name: pycalphad
   version: {{ version }}
@@ -13,7 +13,7 @@ build:
   skip: true  # [py2k]
   skip: true  # [py<311]
   skip: true  # [python_impl == "pypy"]
-  number: 2
+  number: 0
 
 requirements:
   build:
